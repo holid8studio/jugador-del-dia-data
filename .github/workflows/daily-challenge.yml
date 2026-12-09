@@ -1,99 +1,98 @@
 name: Update Daily Challenge
 
 on:
-schedule:
-# 00:00 CET (UTC+1 en invierno) = 23:00 UTC del dia anterior
-- cron: "0 23 * * *"
-workflow_dispatch:
-inputs:
-  fecha:
-    description: "Fecha opcional (YYYY-MM-DD) para forzar un dia concreto"
-    required: false
-    default: ""
+  schedule:
+    - cron: "0 23 * * *"
+  workflow_dispatch:
+    inputs:
+      fecha:
+        description: "Fecha opcional (YYYY-MM-DD)"
+        required: false
+        default: ""
 
 permissions:
-contents: write
+  contents: write
 
 jobs:
-update-challenge:
-runs-on: ubuntu-latest
-steps:
-  - name: Checkout repository
-    uses: actions/checkout@v4
+  update-challenge:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
 
-  - name: Generate challenges.json for target date
-    shell: bash
-    run: |
-      set -euo pipefail
-      TARGET_DATE="${{ inputs.fecha }}"
-      if [ -z "$TARGET_DATE" ]; then
-        TARGET_DATE=$(TZ="Europe/Madrid" date +"%Y-%m-%d")
-      fi
-      echo "Generando challenges.json para la fecha: $TARGET_DATE"
+      - name: Generate challenges.json for target date
+        shell: bash
+        run: |
+          set -euo pipefail
+          TARGET_DATE="${{ inputs.fecha }}"
+          if [ -z "$TARGET_DATE" ]; then
+            TARGET_DATE=$(TZ="Europe/Madrid" date +"%Y-%m-%d")
+          fi
+          echo "Generando challenges.json para la fecha: $TARGET_DATE"
 
-      python3 - "$TARGET_DATE" <<'PY'
-      import csv
-      import json
-      import sys
-      from pathlib import Path
+          python3 - "$TARGET_DATE" <<'PY'
+          import csv
+          import json
+          import sys
+          from pathlib import Path
 
-      target_date = sys.argv[1].strip()
-      csv_path = Path("retos.csv")
-      out_path = Path("challenges.json")
+          target_date = sys.argv[1].strip()
+          csv_path = Path("retos.csv")
+          out_path = Path("challenges.json")
 
-      if not csv_path.exists():
-          raise FileNotFoundError("No se encontro retos.csv en la raiz del repositorio.")
+          if not csv_path.exists():
+              raise FileNotFoundError("No se encontro retos.csv en la raiz del repositorio.")
 
-      rows = []
-      with csv_path.open("r", encoding="utf-8-sig", newline="") as f:
-          reader = csv.DictReader(f)
-          for row in reader:
-              if (row.get("date") or "").strip() == target_date:
-                  rows.append(row)
+          rows = []
+          with csv_path.open("r", encoding="utf-8-sig", newline="") as f:
+              reader = csv.DictReader(f)
+              for row in reader:
+                  if (row.get("date") or "").strip() == target_date:
+                      rows.append(row)
 
-      if not rows:
-          raise ValueError(f"No hay filas en retos.csv para la fecha {target_date}")
+          if not rows:
+              raise ValueError(f"No hay filas en retos.csv para la fecha {target_date}")
 
-      challenge_number = int(rows[0]["challengeNumber"].strip())
-      clubs = []
-      for r in rows:
-          clubs.append({
-              "id": r["clubId"].strip(),
-              "targetSurname": r["targetSurname"].strip().upper(),
-              "fullName": r["fullName"].strip(),
-              "metaEs": r["metaEs"].strip(),
-              "metaEn": r["metaEn"].strip(),
-          })
+          challenge_number = int(rows[0]["challengeNumber"].strip())
+          clubs = []
+          for r in rows:
+              clubs.append({
+                  "id": r["clubId"].strip(),
+                  "targetSurname": r["targetSurname"].strip().upper(),
+                  "fullName": r["fullName"].strip(),
+                  "metaEs": r["metaEs"].strip(),
+                  "metaEn": r["metaEn"].strip(),
+              })
 
-      payload = {
-          "version": 1,
-          "challengeNumber": challenge_number,
-          "clubs": clubs,
-      }
+          payload = {
+              "version": 1,
+              "challengeNumber": challenge_number,
+              "clubs": clubs,
+          }
 
-      out_path.write_text(
-          json.dumps(payload, ensure_ascii=False, indent=2) + "\n",
-          encoding="utf-8",
-      )
-      PY
+          out_path.write_text(
+              json.dumps(payload, ensure_ascii=False, indent=2) + "\n",
+              encoding="utf-8",
+          )
+          PY
 
-  - name: Commit and push if challenges.json changed
-    shell: bash
-    run: |
-      set -euo pipefail
-      git config user.name "github-actions[bot]"
-      git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+      - name: Commit and push if challenges.json changed
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-      git add challenges.json
-      if git diff --staged --quiet; then
-        echo "No hay cambios en challenges.json."
-        exit 0
-      fi
+          git add challenges.json
+          if git diff --staged --quiet; then
+            echo "No hay cambios en challenges.json."
+            exit 0
+          fi
 
-      TARGET_DATE="${{ inputs.fecha }}"
-      if [ -z "$TARGET_DATE" ]; then
-        TARGET_DATE=$(TZ="Europe/Madrid" date +"%Y-%m-%d")
-      fi
+          TARGET_DATE="${{ inputs.fecha }}"
+          if [ -z "$TARGET_DATE" ]; then
+            TARGET_DATE=$(TZ="Europe/Madrid" date +"%Y-%m-%d")
+          fi
 
-      git commit -m "Auto-update challenges.json for ${TARGET_DATE}"
-      git push
+          git commit -m "Auto-update challenges.json for ${TARGET_DATE}"
+          git push
