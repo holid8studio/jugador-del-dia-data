@@ -1,48 +1,48 @@
 {
     "version":  1,
-    "challengeNumber":  43,
+    "challengeNumber":  44,
     "clubs":  [
                   {
                       "metaEs":  "Centrocampista · Dorsal 10",
-                      "targetSurname":  "MODRIC",
+                      "targetSurname":  "GULER",
                       "metaEn":  "Midfielder · Number 10",
                       "id":  "madrid",
-                      "fullName":  "LUKA MODRIĆ"
+                      "fullName":  "ARDA GULER"
                   },
                   {
                       "metaEs":  "Delantero · Dorsal 10",
-                      "targetSurname":  "MESSI",
+                      "targetSurname":  "RODRI",
                       "metaEn":  "Forward · Number 10",
                       "id":  "barca",
-                      "fullName":  "LIONEL MESSI"
+                      "fullName":  "RODRIGO HERNANDEZ"
                   },
                   {
                       "metaEs":  "Centrocampista · Dorsal 10",
-                      "targetSurname":  "BAENA",
+                      "targetSurname":  "BARRIOS",
                       "metaEn":  "Midfielder · Number 10",
                       "id":  "atleti",
-                      "fullName":  "ÁLEX BAENA"
+                      "fullName":  "PABLO BARRIOS"
                   },
                   {
                       "metaEs":  "Portero · Dorsal 1",
-                      "targetSurname":  "PALOP",
+                      "targetSurname":  "CAPEL",
                       "metaEn":  "Goalkeeper · Number 1",
                       "id":  "sevilla",
-                      "fullName":  "ANDRÉS PALOP"
+                      "fullName":  "DIEGO CAPEL"
                   },
                   {
                       "metaEs":  "Defensa · Dorsal 5",
-                      "targetSurname":  "BARTRA",
+                      "targetSurname":  "DOBLAS",
                       "metaEn":  "Defender · Number 5",
                       "id":  "betis",
-                      "fullName":  "MARC BARTRA"
+                      "fullName":  "TONI DOBLAS"
                   },
                   {
-                      "metaEs":  "Delantero · Ascenso 1998",
-                      "targetSurname":  "CUYAMI",
-                      "metaEn":  "Forward · 1998 Promotion",
+                      "metaEs":  "Delantero · Ascenso 2002",
+                      "targetSurname":  "EPITIE",
+                      "metaEn":  "Forward · 2002 Promotion",
                       "id":  "recre",
-                      "fullName":  "JON CUYAMI"
+                      "fullName":  "EPITIE"
                   }
               ]
 }
