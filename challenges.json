@@ -1,0 +1,48 @@
+{
+"version": 1,
+"challengeNumber": 42,
+"clubs": [
+{
+  "id": "madrid",
+  "targetSurname": "HIERRO",
+  "fullName": "FERNANDO HIERRO",
+  "metaEs": "Leyenda · Defensa · Dorsal 4",
+  "metaEn": "Legend · Defender · Number 4"
+},
+{
+  "id": "barca",
+  "targetSurname": "PUYOL",
+  "fullName": "CARLES PUYOL",
+  "metaEs": "Leyenda · Defensa · Dorsal 5",
+  "metaEn": "Legend · Defender · Number 5"
+},
+{
+  "id": "atleti",
+  "targetSurname": "GODIN",
+  "fullName": "DIEGO GODÍN",
+  "metaEs": "Leyenda · Defensa · Dorsal 2",
+  "metaEn": "Legend · Defender · Number 2"
+},
+{
+  "id": "sevilla",
+  "targetSurname": "REYES",
+  "fullName": "JOSÉ ANTONIO REYES",
+  "metaEs": "Leyenda · Extremo · Dorsal 10",
+  "metaEn": "Legend · Winger · Number 10"
+},
+{
+  "id": "betis",
+  "targetSurname": "FINIDI",
+  "fullName": "FINIDI GEORGE",
+  "metaEs": "Leyenda · Extremo · Dorsal 25",
+  "metaEn": "Legend · Winger · Number 25"
+},
+{
+  "id": "recre",
+  "targetSurname": "LOREN",
+  "fullName": "LOREN",
+  "metaEs": "Leyenda · Delantero · Dorsal 9",
+  "metaEn": "Legend · Forward · Number 9"
+}
+]
+}
