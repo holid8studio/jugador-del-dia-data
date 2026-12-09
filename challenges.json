@@ -1,48 +1,99 @@
 {
-  "version": 1,
-  "challengeNumber": 43,
-  "clubs": [
-    {
-      "id": "madrid",
-      "targetSurname": "MODRIC",
-      "fullName": "LUKA MODRIĆ",
-      "metaEs": "Centrocampista · Dorsal 10",
-      "metaEn": "Midfielder · Number 10"
-    },
-    {
-      "id": "barca",
-      "targetSurname": "MESSI",
-      "fullName": "LIONEL MESSI",
-      "metaEs": "Delantero · Dorsal 10",
-      "metaEn": "Forward · Number 10"
-    },
-    {
-      "id": "atleti",
-      "targetSurname": "BAENA",
-      "fullName": "ÁLEX BAENA",
-      "metaEs": "Centrocampista · Dorsal 10",
-      "metaEn": "Midfielder · Number 10"
-    },
-    {
-      "id": "sevilla",
-      "targetSurname": "PALOP",
-      "fullName": "ANDRÉS PALOP",
-      "metaEs": "Portero · Dorsal 1",
-      "metaEn": "Goalkeeper · Number 1"
-    },
-    {
-      "id": "betis",
-      "targetSurname": "BARTRA",
-      "fullName": "MARC BARTRA",
-      "metaEs": "Defensa · Dorsal 5",
-      "metaEn": "Defender · Number 5"
-    },
-    {
-      "id": "recre",
-      "targetSurname": "CUYAMI",
-      "fullName": "JON CUYAMI",
-      "metaEs": "Delantero · Ascenso 1998",
-      "metaEn": "Forward · 1998 Promotion"
-    }
-  ]
+    "version":  2,
+    "days":  {
+                 "2026-12-10":  {
+                                    "challengeNumber":  43,
+                                    "clubs":  [
+                                                  {
+                                                      "metaEs":  "Centrocampista · Dorsal 10",
+                                                      "targetSurname":  "MODRIC",
+                                                      "metaEn":  "Midfielder · Number 10",
+                                                      "id":  "madrid",
+                                                      "fullName":  "LUKA MODRIĆ"
+                                                  },
+                                                  {
+                                                      "metaEs":  "Delantero · Dorsal 10",
+                                                      "targetSurname":  "MESSI",
+                                                      "metaEn":  "Forward · Number 10",
+                                                      "id":  "barca",
+                                                      "fullName":  "LIONEL MESSI"
+                                                  },
+                                                  {
+                                                      "metaEs":  "Centrocampista · Dorsal 10",
+                                                      "targetSurname":  "BAENA",
+                                                      "metaEn":  "Midfielder · Number 10",
+                                                      "id":  "atleti",
+                                                      "fullName":  "ÁLEX BAENA"
+                                                  },
+                                                  {
+                                                      "metaEs":  "Portero · Dorsal 1",
+                                                      "targetSurname":  "PALOP",
+                                                      "metaEn":  "Goalkeeper · Number 1",
+                                                      "id":  "sevilla",
+                                                      "fullName":  "ANDRÉS PALOP"
+                                                  },
+                                                  {
+                                                      "metaEs":  "Defensa · Dorsal 5",
+                                                      "targetSurname":  "BARTRA",
+                                                      "metaEn":  "Defender · Number 5",
+                                                      "id":  "betis",
+                                                      "fullName":  "MARC BARTRA"
+                                                  },
+                                                  {
+                                                      "metaEs":  "Delantero · Ascenso 1998",
+                                                      "targetSurname":  "CUYAMI",
+                                                      "metaEn":  "Forward · 1998 Promotion",
+                                                      "id":  "recre",
+                                                      "fullName":  "JON CUYAMI"
+                                                  }
+                                              ]
+                                },
+                 "2026-12-11":  {
+                                    "challengeNumber":  44,
+                                    "clubs":  [
+                                                  {
+                                                      "metaEs":  "Centrocampista · Dorsal 10",
+                                                      "targetSurname":  "GULER",
+                                                      "metaEn":  "Midfielder · Number 10",
+                                                      "id":  "madrid",
+                                                      "fullName":  "ARDA GULER"
+                                                  },
+                                                  {
+                                                      "metaEs":  "Delantero · Dorsal 10",
+                                                      "targetSurname":  "RODRI",
+                                                      "metaEn":  "Forward · Number 10",
+                                                      "id":  "barca",
+                                                      "fullName":  "RODRIGO HERNANDEZ"
+                                                  },
+                                                  {
+                                                      "metaEs":  "Centrocampista · Dorsal 10",
+                                                      "targetSurname":  "BARRIOS",
+                                                      "metaEn":  "Midfielder · Number 10",
+                                                      "id":  "atleti",
+                                                      "fullName":  "PABLO BARRIOS"
+                                                  },
+                                                  {
+                                                      "metaEs":  "Portero · Dorsal 1",
+                                                      "targetSurname":  "CAPEL",
+                                                      "metaEn":  "Goalkeeper · Number 1",
+                                                      "id":  "sevilla",
+                                                      "fullName":  "DIEGO CAPEL"
+                                                  },
+                                                  {
+                                                      "metaEs":  "Defensa · Dorsal 5",
+                                                      "targetSurname":  "DOBLAS",
+                                                      "metaEn":  "Defender · Number 5",
+                                                      "id":  "betis",
+                                                      "fullName":  "TONI DOBLAS"
+                                                  },
+                                                  {
+                                                      "metaEs":  "Delantero · Ascenso 2002",
+                                                      "targetSurname":  "EPITIE",
+                                                      "metaEn":  "Forward · 2002 Promotion",
+                                                      "id":  "recre",
+                                                      "fullName":  "EPITIE"
+                                                  }
+                                              ]
+                                }
+             }
 }
