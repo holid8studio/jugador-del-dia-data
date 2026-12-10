@@ -2,53 +2,6 @@
     "version":  2,
     "days":  {
                  "2026-12-10":  {
-                                    "challengeNumber":  43,
-                                    "clubs":  [
-                                                  {
-                                                      "metaEs":  "Centrocampista · Dorsal 10",
-                                                      "targetSurname":  "MODRIC",
-                                                      "metaEn":  "Midfielder · Number 10",
-                                                      "id":  "madrid",
-                                                      "fullName":  "LUKA MODRIĆ"
-                                                  },
-                                                  {
-                                                      "metaEs":  "Delantero · Dorsal 10",
-                                                      "targetSurname":  "MESSI",
-                                                      "metaEn":  "Forward · Number 10",
-                                                      "id":  "barca",
-                                                      "fullName":  "LIONEL MESSI"
-                                                  },
-                                                  {
-                                                      "metaEs":  "Centrocampista · Dorsal 10",
-                                                      "targetSurname":  "BAENA",
-                                                      "metaEn":  "Midfielder · Number 10",
-                                                      "id":  "atleti",
-                                                      "fullName":  "ÁLEX BAENA"
-                                                  },
-                                                  {
-                                                      "metaEs":  "Portero · Dorsal 1",
-                                                      "targetSurname":  "PALOP",
-                                                      "metaEn":  "Goalkeeper · Number 1",
-                                                      "id":  "sevilla",
-                                                      "fullName":  "ANDRÉS PALOP"
-                                                  },
-                                                  {
-                                                      "metaEs":  "Defensa · Dorsal 5",
-                                                      "targetSurname":  "BARTRA",
-                                                      "metaEn":  "Defender · Number 5",
-                                                      "id":  "betis",
-                                                      "fullName":  "MARC BARTRA"
-                                                  },
-                                                  {
-                                                      "metaEs":  "Delantero · Ascenso 1998",
-                                                      "targetSurname":  "CUYAMI",
-                                                      "metaEn":  "Forward · 1998 Promotion",
-                                                      "id":  "recre",
-                                                      "fullName":  "JON CUYAMI"
-                                                  }
-                                              ]
-                                },
-                 "2026-12-11":  {
                                     "challengeNumber":  44,
                                     "clubs":  [
                                                   {
@@ -92,6 +45,53 @@
                                                       "metaEn":  "Forward · 2002 Promotion",
                                                       "id":  "recre",
                                                       "fullName":  "EPITIE"
+                                                  }
+                                              ]
+                                },
+                 "2026-12-11":  {
+                                    "challengeNumber":  43,
+                                    "clubs":  [
+                                                  {
+                                                      "metaEs":  "Centrocampista · Dorsal 10",
+                                                      "targetSurname":  "MODRIC",
+                                                      "metaEn":  "Midfielder · Number 10",
+                                                      "id":  "madrid",
+                                                      "fullName":  "LUKA MODRIĆ"
+                                                  },
+                                                  {
+                                                      "metaEs":  "Delantero · Dorsal 10",
+                                                      "targetSurname":  "MESSI",
+                                                      "metaEn":  "Forward · Number 10",
+                                                      "id":  "barca",
+                                                      "fullName":  "LIONEL MESSI"
+                                                  },
+                                                  {
+                                                      "metaEs":  "Centrocampista · Dorsal 10",
+                                                      "targetSurname":  "BAENA",
+                                                      "metaEn":  "Midfielder · Number 10",
+                                                      "id":  "atleti",
+                                                      "fullName":  "ÁLEX BAENA"
+                                                  },
+                                                  {
+                                                      "metaEs":  "Portero · Dorsal 1",
+                                                      "targetSurname":  "PALOP",
+                                                      "metaEn":  "Goalkeeper · Number 1",
+                                                      "id":  "sevilla",
+                                                      "fullName":  "ANDRÉS PALOP"
+                                                  },
+                                                  {
+                                                      "metaEs":  "Defensa · Dorsal 5",
+                                                      "targetSurname":  "BARTRA",
+                                                      "metaEn":  "Defender · Number 5",
+                                                      "id":  "betis",
+                                                      "fullName":  "MARC BARTRA"
+                                                  },
+                                                  {
+                                                      "metaEs":  "Delantero · Ascenso 1998",
+                                                      "targetSurname":  "CUYAMI",
+                                                      "metaEn":  "Forward · 1998 Promotion",
+                                                      "id":  "recre",
+                                                      "fullName":  "JON CUYAMI"
                                                   }
                                               ]
                                 }
